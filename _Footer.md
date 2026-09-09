@@ -1,0 +1,1 @@
+Bolear a GitHub que no use más mi internet igualmente Wordpress. Que paguen por todo lo robado y que se alegren de mi vida : los versares scams son ellos y dela mans malos 
